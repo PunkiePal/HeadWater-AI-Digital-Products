@@ -31,13 +31,6 @@ Every standalone engine includes a **$0.00 Free Evaluation Sample** complete wit
 
 ---
 
-## Business & Contact Information
-* **Organization:** HeadWater Corporate — HeadWater AI Digital Products Division *(Established 2026)*
-* **Direct Inquiries & Enterprise Licensing:** `headwateraistudio@outlook.com` *(Every message is read directly)*
-
----
-
-
 
 ## Why Engineering & AI Teams Choose HeadWater
 * **Built for Both AI & Data Workflows:** Prepares clean UTF-8 JSON, JSONL, CSV, and boundary-sanitized text for RAG pipelines, LLM fine-tuning, vector embeddings, and production ETL jobs.
