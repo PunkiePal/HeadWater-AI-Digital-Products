@@ -15,7 +15,7 @@ Every standalone engine includes a **$0.00 Free Evaluation Sample** complete wit
 
 | Pipeline Stage | Engine | Price | Technical Docs | Free QC Sample ($0) | Official Checkout |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Stage 1: Ingestion** | **HeadWater AI Data Ingestion Engine** *(Blue)* | **$49.99** | [Specs & Docs](HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](PASTE_BLUE_SAMPLE_URL) | [Buy Now](PASTE_BLUE_BUY_URL) |
+| **Stage 1: Ingestion** | **HeadWater AI Data Ingestion Engine** *(Blue)* | **$49.99** | [Specs & Docs](HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](https://payhip.com/b/xCWRS) | [Buy Now](https://payhip.com/b/lmFL9) |
 | **Stage 2: Preparation** | **HeadWater Data Preparation Engine** *(Purple)* | **$49.99** | [Specs & Docs](headwater-data-preparation-engine-.md) | [Download Free Sample](PASTE_PURPLE_SAMPLE_URL) | [Buy Now](PASTE_PURPLE_BUY_URL) |
 | **Stage 3: Cleansing** | **HeadWater Text Cleansing Engine** *(Orange)* | **$39.99** | [Specs & Docs](headwater_text_cleansing_engine.md) | [Download Free Sample](PASTE_ORANGE_SAMPLE_URL) | [Buy Now](PASTE_ORANGE_BUY_URL) |
 | **Stage 4: Sanitation** | **HeadWater Live System Sanitation Runtime Engine** *(Red)* | **$29.99** | [Specs & Docs](HeadWater%20Live%20System%20Sanitation%20Runtime%20Engine.md) | [Download Free Sample](PASTE_RED_SAMPLE_URL) | [Buy Now](PASTE_RED_BUY_URL) |
