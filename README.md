@@ -31,18 +31,9 @@ Every standalone engine includes a **$0.00 Free Evaluation Sample** complete wit
 
 ---
 
-
-## Why Engineering & AI Teams Choose HeadWater
-* **Built for Both AI & Data Workflows:** Prepares clean UTF-8 JSON, JSONL, CSV, and boundary-sanitized text for RAG pipelines, LLM fine-tuning, vector embeddings, and production ETL jobs.
-* **100% Air-Gapped & Offline:** Zero network calls and zero cloud dependencies—sensitive enterprise data never leaves your machine.
-* **Cross-Platform Verified:** Tested across **Windows 10 / 11 & Windows Server** as well as **Ubuntu 20.04 / 22.04 LTS** and mainstream Linux distributions.
-* **Evaluation License:** Review our [Free Sample Evaluation License](HEADWATER_FREE_SAMPLE_LICENSE.md) before testing.
-
----
-
 ## Business & Contact Information
 * **Organization:** HeadWater Corporate — HeadWater AI Digital Products Division *(Established 2026)*
-* **Direct Inquiries & Enterprise Licensing:** `headwateraistudio@outlook.com` *(Every message is read directly)*
+* **Direct Inquiries & Enterprise Licensing:**  *[headwateraistudio@outlook.com](mailto:headwateraistudio@outlook.com)(Every message is read directly)*
 
 ---
 
