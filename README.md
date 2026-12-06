@@ -5,7 +5,7 @@
 
 HeadWater builds deterministic, standalone Python execution engines that transform messy, untrusted, multi-encoding files into clean, validated, LLM- and database-ready outputs—completely inside your own infrastructure.
 
-**Official Storefront:** [Visit Official Store](PASTE_STORE_URL_HERE)
+**Official Storefront:** [Visit Official Store](https://payhip.com/HeadWaterAIDigitalProducts)
 
 ---
 
