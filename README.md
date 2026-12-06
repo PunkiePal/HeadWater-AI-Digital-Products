@@ -5,23 +5,39 @@
 
 HeadWater builds deterministic, standalone Python execution engines that transform messy, untrusted, multi-encoding files into clean, validated, LLM- and database-ready outputs—completely inside your own infrastructure.
 
-**Official Storefront:** [Visit the HeadWater Payhip Store](https://payhip.com)
+**Official Storefront:** [Visit Official Store](PASTE_STORE_URL_HERE)
 
 ---
 
 ## Complete Product & Free Evaluation Sample Directory
 
-Every standalone engine includes a **$0.00 Free Evaluation Sample** on Payhip complete with real edge-case inputs, verified before-and-after outputs, and a formal **Quality Control & Qualification Verification Report (`qc_verification_report.md`)**.
+Every standalone engine includes a **$0.00 Free Evaluation Sample** complete with real edge-case inputs, verified before-and-after outputs, and a formal **Quality Control & Qualification Verification Report (`qc_verification_report.md`)**.
 
 | Pipeline Stage | Engine | Price | Technical Docs | Free QC Sample ($0) | Official Checkout |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Stage 1: Ingestion** | **HeadWater AI Data Ingestion Engine** *(Blue)* | **$49.99** | [Specs & Docs](HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
-| **Stage 2: Preparation** | **HeadWater Data Preparation Engine** *(Purple)* | **$49.99** | [Specs & Docs](headwater-data-preparation-engine-.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
-| **Stage 3: Cleansing** | **HeadWater Text Cleansing Engine** *(Orange)* | **$39.99** | [Specs & Docs](headwater_text_cleansing_engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
-| **Stage 4: Sanitation** | **HeadWater Live System Sanitation Runtime Engine** *(Red)* | **$29.99** | [Specs & Docs](HeadWater%20Live%20System%20Sanitation%20Runtime%20Engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
-| **Full 4-Stage Suite** | **HeadWater AI Data Pipeline Suite (4-Engine Bundle)** | **$119.99** *(Save $49.97)* | All 4 Engines Included (`$169.96` Value) | Test All 4 Samples Above | [Buy Bundle on Payhip](https://payhip.com) |
+| **Stage 1: Ingestion** | **HeadWater AI Data Ingestion Engine** *(Blue)* | **$49.99** | [Specs & Docs](HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](PASTE_BLUE_SAMPLE_URL) | [Buy Now](PASTE_BLUE_BUY_URL) |
+| **Stage 2: Preparation** | **HeadWater Data Preparation Engine** *(Purple)* | **$49.99** | [Specs & Docs](headwater-data-preparation-engine-.md) | [Download Free Sample](PASTE_PURPLE_SAMPLE_URL) | [Buy Now](PASTE_PURPLE_BUY_URL) |
+| **Stage 3: Cleansing** | **HeadWater Text Cleansing Engine** *(Orange)* | **$39.99** | [Specs & Docs](headwater_text_cleansing_engine.md) | [Download Free Sample](PASTE_ORANGE_SAMPLE_URL) | [Buy Now](PASTE_ORANGE_BUY_URL) |
+| **Stage 4: Sanitation** | **HeadWater Live System Sanitation Runtime Engine** *(Red)* | **$29.99** | [Specs & Docs](HeadWater%20Live%20System%20Sanitation%20Runtime%20Engine.md) | [Download Free Sample](PASTE_RED_SAMPLE_URL) | [Buy Now](PASTE_RED_BUY_URL) |
+| **Full 4-Stage Suite** | **HeadWater AI Data Pipeline Suite (4-Engine Bundle)** | **$119.99** *(Save $49.97)* | All 4 Engines Included (`$169.96` Value) | Test All 4 Samples Above | [Buy Bundle](PASTE_BUNDLE_BUY_URL) |
 
 ---
+
+## Why Engineering & AI Teams Choose HeadWater
+* **Built for Both AI & Data Workflows:** Prepares clean UTF-8 JSON, JSONL, CSV, and boundary-sanitized text for RAG pipelines, LLM fine-tuning, vector embeddings, and production ETL jobs.
+* **100% Air-Gapped & Offline:** Zero network calls and zero cloud dependencies—sensitive enterprise data never leaves your machine.
+* **Cross-Platform Verified:** Tested across **Windows 10 / 11 & Windows Server** as well as **Ubuntu 20.04 / 22.04 LTS** and mainstream Linux distributions.
+* **Evaluation License:** Review our [Free Sample Evaluation License](HEADWATER_FREE_SAMPLE_LICENSE.md) before testing.
+
+---
+
+## Business & Contact Information
+* **Organization:** HeadWater Corporate — HeadWater AI Digital Products Division *(Established 2026)*
+* **Direct Inquiries & Enterprise Licensing:** `headwateraistudio@outlook.com` *(Every message is read directly)*
+
+---
+
+
 
 ## Why Engineering & AI Teams Choose HeadWater
 * **Built for Both AI & Data Workflows:** Prepares clean UTF-8 JSON, JSONL, CSV, and boundary-sanitized text for RAG pipelines, LLM fine-tuning, vector embeddings, and production ETL jobs.
