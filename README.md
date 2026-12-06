@@ -1,29 +1,43 @@
-# About HeadWater's AI Digital Products
+# HeadWater AI Digital Products
+### Enterprise-Grade Offline Python Engines for AI/LLM & Data Engineering Pipelines
 
-**Product Directory**
+**100% Local & Air-Gapped • Zero External Dependencies • One-Time Perpetual Business License (No Subscriptions)**
 
-**Explore the individual product pages and their associated information:**
+HeadWater builds deterministic, standalone Python execution engines that transform messy, untrusted, multi-encoding files into clean, validated, LLM- and database-ready outputs—completely inside your own infrastructure.
 
-- [HeadWater AI Data Ingestion Engine](HeadWater%20AI%20Data%20Ingestion%20Engine.md)
-- [HeadWater Data Preparation Engine](headwater-data-preparation-engine-.md)
-- [HeadWater Text Cleansing Engine](headwater_text_cleansing_engine.md)
-- [HeadWater Live System Sanitation Runtime Engine](https://github.com/PunkiePal/HeadWater-AI-Digital-Products/blob/main/HeadWater%20Live%20System%20Sanitation%20Runtime%20Engine.md)
+**Official Storefront:** [Visit the HeadWater Payhip Store](https://payhip.com)
 
-Additional product information and resources will be organized here as the portfolio develops.
+---
 
-Business and Product Information
+## Complete Product & Free Evaluation Sample Directory
 
-This repository serves as a public information and documentation hub for HeadWater AI Digital Products and future community. It provides business information and links to individual product resources.
+Every standalone engine includes a **$0.00 Free Evaluation Sample** on Payhip complete with real edge-case inputs, verified before-and-after outputs, and a formal **Quality Control & Qualification Verification Report (`qc_verification_report.md`)**.
 
-Customers should consult each product's own documentation and licensing information for its specific scope, intended use, requirements, and terms of purchase.
+| Pipeline Stage | Engine | Price | Technical Docs | Free QC Sample ($0) | Official Checkout |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Stage 1: Ingestion** | **HeadWater AI Data Ingestion Engine** *(Blue)* | **$49.99** | [Specs & Docs](HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
+| **Stage 2: Preparation** | **HeadWater Data Preparation Engine** *(Purple)* | **$49.99** | [Specs & Docs](headwater-data-preparation-engine-.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
+| **Stage 3: Cleansing** | **HeadWater Text Cleansing Engine** *(Orange)* | **$39.99** | [Specs & Docs](headwater_text_cleansing_engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
+| **Stage 4: Sanitation** | **HeadWater Live System Sanitation Runtime Engine** *(Red)* | **$29.99** | [Specs & Docs](HeadWater%20Live%20System%20Sanitation%20Runtime%20Engine.md) | [Download Free Sample](https://payhip.com) | [Buy on Payhip](https://payhip.com) |
+| **Full 4-Stage Suite** | **HeadWater AI Data Pipeline Suite (4-Engine Bundle)** | **$119.99** *(Save $49.97)* | All 4 Engines Included (`$169.96` Value) | Test All 4 Samples Above | [Buy Bundle on Payhip](https://payhip.com) |
 
-contact us; and I read every email:
+---
 
-Email: headwateraistudio@outlook.com
+## Why Engineering & AI Teams Choose HeadWater
+* **Built for Both AI & Data Workflows:** Prepares clean UTF-8 JSON, JSONL, CSV, and boundary-sanitized text for RAG pipelines, LLM fine-tuning, vector embeddings, and production ETL jobs.
+* **100% Air-Gapped & Offline:** Zero network calls and zero cloud dependencies—sensitive enterprise data never leaves your machine.
+* **Cross-Platform Verified:** Tested across **Windows 10 / 11 & Windows Server** as well as **Ubuntu 20.04 / 22.04 LTS** and mainstream Linux distributions.
+* **Evaluation License:** Review our [Free Sample Evaluation License](HEADWATER_FREE_SAMPLE_LICENSE.md) before testing.
 
-HeadWater Corporate
-HeadWater AI Digital Products Division
-Established 2026
+---
+
+## Business & Contact Information
+* **Organization:** HeadWater Corporate — HeadWater AI Digital Products Division *(Established 2026)*
+* **Direct Inquiries & Enterprise Licensing:** `headwateraistudio@outlook.com` *(Every message is read directly)*
+
+---
+
+
 # Understanding the Structural Problem Behind AI Data Ingestion
 
 Artificial intelligence systems are only as dependable as the information environment through which they receive and process information.
