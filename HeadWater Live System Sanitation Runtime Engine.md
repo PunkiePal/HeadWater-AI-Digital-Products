@@ -6,7 +6,7 @@ This engine provides a controlled runtime sanitation layer designed to enforce p
 
 The runtime engine applies controlled prompt-gateway processing, enforces a defined 400-word limit, and provides processing status and error reporting through its execution interface.
 
-[![Free Sample](https://img.shields.io/badge/Free_Sample-Download-brightgreen)]()
+[![Free Sample](https://img.shields.io/badge/Free_Sample-Download-brightgreen)](https://huggingface.co/datasets/headwaterai/headwater-live-system-sanitation-runtime-engine)
 [![Buy License ](https://img.shields.io/badge/Buy_License-$29.00-success?style=for-the-badge&logo=payhip)](https://payhip.com/b/P6XZE)
 
 ## You Can Have it Now
