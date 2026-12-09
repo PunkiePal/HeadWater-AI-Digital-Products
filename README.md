@@ -15,7 +15,7 @@ Every engine has a $0.00 free evaluation sample with real edge-case inputs, befo
 
 | What it does | Engine | Price | Technical Docs | Free Sample ($0) | Checkout |
 | --- | --- | --- | --- | --- | --- |
-| Text file cleanup and audit report | HeadWater AI Data Ingestion Engine (Blue) | $49.99 | [Specs & Docs](PASTE_BLUE_DOCS_LINK) | [Download Free Sample](https://huggingface.co/datasets/headwaterai/HeadWater-AI-Data-Ingestion-Engine) | [Buy Now](https://payhip.com/b/lmFL9) |
+| Text file cleanup and audit report | HeadWater AI Data Ingestion Engine (Blue) | $49.99 | [Specs & Docs](https://github.com/PunkiePal/HeadWater-AI-Digital-Products/blob/main/HeadWater%20AI%20Data%20Ingestion%20Engine.md) | [Download Free Sample](https://huggingface.co/datasets/headwaterai/HeadWater-AI-Data-Ingestion-Engine) | [Buy Now](https://payhip.com/b/lmFL9) |
 | Line-by-line text cleanup | HeadWater Text Cleansing Engine (Orange) | $39.99 | [Specs & Docs](PASTE_ORANGE_DOCS_LINK) | [Download Free Sample](https://huggingface.co/datasets/headwaterai/HeadWater-Text-Cleansing-Engine) | [Buy Now](https://payhip.com/b/vmcjQ) |
 | Hidden-character removal and 400-word check | HeadWater Live System Sanitation Runtime Engine (Red) | $29.99 | [Specs & Docs](PASTE_RED_DOCS_LINK) | [Download Free Sample](https://huggingface.co/datasets/headwaterai/headwater-live-system-sanitation-runtime-engine) | [Buy Now](https://payhip.com/b/P6XZE) |
 
