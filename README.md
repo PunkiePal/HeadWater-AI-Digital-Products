@@ -7,7 +7,7 @@ Runs Locally • No Network Connections • Python Standard Library Only • One
 
 HeadWater builds standalone Python engines that clean and check text files on your own computer. Nothing is sent anywhere.
 
-Official Storefront: [Visit Official Store](PASTE_STORE_LINK)
+Official Storefront: [Visit Official Store]( https://payhip.com/HeadWaterAIDigitalProducts)
 
 ## Product & Free Evaluation Sample Directory
 
