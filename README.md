@@ -24,7 +24,7 @@ Every engine has a $0.00 free evaluation sample with real edge-case inputs, befo
 - **Built for AI and data work:** cleans text before it goes into RAG, fine-tuning, embedding or ETL steps.
 - **Runs locally:** makes no network connections. Your files stay on your computer.
 - **Tested, and honest about it:** tested on Ubuntu Linux and GitHub's Windows test machines. Each engine's qualification record shows what was and wasn't tested.
-- **Evaluation License:** please review our [Free Sample Evaluation License](PASTE_LICENSE_LINK) before testing.
+- - **Evaluation License:** please review our [Free Sample Evaluation License](https://huggingface.co/datasets/headwaterai/HeadWater-AI-Data-Ingestion-Engine/blob/main/LICENSE.md) before testing.
 
 ## Business & Contact Information
 
